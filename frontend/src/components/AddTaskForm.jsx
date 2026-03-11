@@ -30,7 +30,7 @@ export default function AddTaskForm({ onAdd }) {
       {success && <div className="success-banner">Task added!</div>}
       <form onSubmit={handleSubmit} className="task-form">
         <div className="field">
-          <label>Title *</label>
+          <label>Title </label>
           <input type="text" placeholder="What needs to be done?" value={title} onChange={(e) => setTitle(e.target.value)} required maxLength={120} />
         </div>
         <div className="field">
